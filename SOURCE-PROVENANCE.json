@@ -1,0 +1,32 @@
+{
+  "project_id": "P007",
+  "origin": "Agent Learning Lab/p007-grammar",
+  "original_acceptance_ids": [
+    "p007-unit",
+    "p007-cli"
+  ],
+  "production_behavior": "UNCHANGED",
+  "source_files": [
+    {
+      "packaged_path": "grammar.py",
+      "origin_relative_path": "p007-grammar/grammar.py",
+      "sha256": "f8095dbca3b6c0fecca8208bfa9acbcbf750537850a71aaf10210b97ea1d3899"
+    },
+    {
+      "packaged_path": "test_grammar.py",
+      "origin_relative_path": "p007-grammar/test_grammar.py",
+      "sha256": "b78442a92f5b5dbc511f67b31af86beb0a547d43f3e267fdfd993a01e968a18a"
+    }
+  ],
+  "fixture_policy": "Reviewed synthetic code-linked cases only; no personal/private/model/media/receipt payloads",
+  "rights": "MIT (house instrument, owner-delegated grant); owned synthetic fixtures CC0-1.0",
+  "allowlist": [
+    ".gitignore",
+    "README.md",
+    "grammar.py",
+    "requirements.txt",
+    "test_grammar.py",
+    "test_portable.py",
+    "SOURCE-PROVENANCE.json"
+  ]
+}
